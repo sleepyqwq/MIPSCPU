@@ -1,0 +1,16 @@
+v2.0 raw
+3c08ffff      # lui $t0, 0xffff
+3508ffff      # ori $t0, $t0, 0xffff
+3109f0f0      # andi $t1, $t0, 0xf0f0
+310a00ff      # andi $t2, $t0, 0x00ff
+312b0f0f      # andi $t3, $t1, 0x0f0f
+ac090000      # sw $t1, 0x00($zero)
+ac0a0004      # sw $t2, 0x04($zero)
+ac0b0008      # sw $t3, 0x08($zero)
+08000008      # j 0x00000008 (循环)
+00000000
+00000000
+00000000
+00000000
+ffffffff      # 测试数据
+12345678
